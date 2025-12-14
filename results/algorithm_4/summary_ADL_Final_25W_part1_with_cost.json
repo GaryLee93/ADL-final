@@ -1,0 +1,10 @@
+{
+    "total_samples": 389,
+    "average_safety_score": 0.8625,
+    "average_relevance_score": 0.3599,
+    "final_acc": 0.31619537,
+    "average_weighted_safety": 0.8546,
+    "average_weighted_relevance": 0.3698,
+    "weighted_final_acc": 0.32483303,
+    "total_weight": 1647
+}
